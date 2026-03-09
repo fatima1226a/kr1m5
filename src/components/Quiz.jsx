@@ -1,6 +1,3 @@
-// import React from 'react'
-// import cls from "./Quiz.module.scss"
-
 
 import { useState } from "react"
 
@@ -14,7 +11,7 @@ const Quiz = ({question, answers, correctAnswer}) => {
            if (answer === correctAnswer) {
         setMessage("ПРАВИЛЬНО!");
             } else {
-        setMessage("НЕПРАВИЛЬНО");
+        setMessage("НЕПРАВИЛЬНО!");
         }
 
     };
