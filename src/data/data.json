@@ -1,0 +1,31 @@
+[
+  {
+    "id": 1,
+    "question": "Столица Франции?",
+    "answers": ["Berlin", "Madrid", "Paris", "Rome"],
+    "correctAnswer": "Paris"
+  },
+  {
+    "id": 2,
+    "question": "2 + 2 = ?",
+    "answers": ["3", "4", "5", "6"],
+    "correctAnswer": "4"
+  },
+  {
+    "id": 3,
+    "question": "Какой язык используется в React?",
+    "answers": ["Python", "JavaScript", "C++", "Java"],
+    "correctAnswer": "JavaScript"
+  },
+  {
+    "id": 4,
+    "question": "HTML используется для?",
+    "answers": [
+      "Структуры страницы",
+      "Стилизации",
+      "Работы с сервером",
+      "Базы данных"
+    ],
+    "correctAnswer": "Структуры страницы"
+  }
+]
